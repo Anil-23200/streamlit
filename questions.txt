@@ -1,0 +1,3 @@
+# One customer question per line. Leave your brand name out.
+What are the best tools for <your category>?
+How do I solve <problem your product solves>?
